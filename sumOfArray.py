@@ -1,11 +1,10 @@
 import sys
 
-if len(sys.argv) == 21:
+if len(sys.argv) == 12:  # 11 numbers + script name
     script_name = sys.argv[0]
-    array = [None] * 11
-    array[10] = int(sys.argv[1])   
+    array = [int(x) for x in sys.argv[1:]]  # take all 11 numbers
 else:
-    array = [1, 2, 3, 9, 7, 10, 5]   
+    array = [1, 2, 3, 9, 7, 10, 5]
 
 sum_of_elements = sum(array)
 print("Sum of array elements:", sum_of_elements)
