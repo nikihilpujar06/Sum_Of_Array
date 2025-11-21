@@ -15,3 +15,4 @@ print("Average of array elements:", avg_of_elements)
 
 print("Max element in array:", max(array))
 print("Min element in array:", min(array))
+print("Program 7")
